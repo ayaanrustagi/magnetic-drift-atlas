@@ -1,0 +1,633 @@
+airport_ident,runway_id,end,from_ident,to_ident,bracket_start,bracket_end,repaint_estimate,model_crossing_date,lag_days,note
+F95,257932,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K0R3,245574,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K38S,240006,LE,12,13,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K47A,241326,LE,04,05,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K4J5,242540,LE,09,10,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K55J,244872,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K6S5,244888,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7A3,241741,LE,08,06,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7F3,243372,LE,17L,18L,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7F3,243371,LE,17R,18R,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7N1,240376,LE,14,13,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K8V1,244281,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAAF,241071,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KABY,244793,LE,04,05,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KABY,244794,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KACJ,245804,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KADH,245658,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KADS,242113,LE,15,16,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KADT,240122,LE,03,04,2026-01-01,2026-04-01,2026-02-15,2018-03-16,2893.0,ok
+KADT,240123,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAEL,243005,LE,04,05,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAEL,243006,LE,16,17,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAFF,242033,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAGZ,242554,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAHC,241020,LE,08,09,2026-01-01,2026-04-01,2026-02-15,2014-07-14,4234.0,ok
+KAIG,241145,LE,08,09,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAIG,241146,LE,16,17,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAIZ,241747,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAKQ,243508,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KALM,241074,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAOH,244324,LE,09,10,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KASL,243368,LE,01,02,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KASN,244022,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAST,245507,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KASY,244634,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KATS,245522,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KATS,245523,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KATW,242982,LE,11,12,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAUS,243456,LE,17L,18L,2022-04-01,2022-07-01,2022-05-16,2016-03-27,2241.0,ok
+KAUS,243455,LE,17R,18R,2022-04-01,2022-07-01,2022-05-16,2016-05-10,2197.0,ok
+KAVK,243099,LE,08,09,2026-01-01,2026-04-01,2026-02-15,2012-06-28,4980.0,ok
+KAVK,243100,LE,17,18,2025-07-01,2025-10-01,2025-08-16,2012-06-17,4808.0,ok
+KAVO,243801,LE,04,05,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAVO,243802,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBAM,242158,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBAM,242159,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBBP,239744,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBCB,241861,LE,12,13,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBDN,251721,LE,16,17,2026-04-01,2026-07-01,2026-05-16,2015-05-09,4025.0,ok
+KBEH,242438,LE,09,10,2026-01-01,2026-04-01,2026-02-15,2022-04-23,1394.0,ok
+KBEH,242439,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIE,241466,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIE,241467,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIF,242341,LE,03,04,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIH,241079,LE,07,08,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIH,241081,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIX,241583,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBQR,240377,LE,08,09,2025-04-01,2025-07-01,2025-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBRO,244286,LE,17,18,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBRY,242169,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBTF,241443,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBTM,244646,LE,11,12,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBVX,241439,LE,07,08,2022-07-01,2022-10-01,2022-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBVX,241440,LE,17,18,2022-07-01,2022-10-01,2022-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCDR,242165,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCDR,242166,LE,11,12,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCFS,245186,LE,05,06,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCFS,245187,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCHK,248301,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCII,242144,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCKC,244098,LE,09,10,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCKF,242717,LE,05,06,2026-01-01,2026-04-01,2026-02-15,2014-01-05,4424.0,ok
+KCLL,243971,LE,10,11,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCLL,243972,LE,16,17,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCLM,245164,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCMX,244798,LE,13,14,2026-01-01,2026-04-01,2026-02-15,2011-07-07,5337.0,ok
+KCNK,241203,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCSB,243137,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCTB,240774,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCVB,244850,LE,15,16,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCVO,241313,LE,17,18,2023-07-01,2023-10-01,2023-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCVO,241313,LE,18,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDIJ,245299,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDLO,241409,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDLS,244744,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDTL,243101,LE,13,14,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDVK,243739,LE,12,13,2024-04-01,2024-07-01,2024-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDXX,241718,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDXX,241719,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KECS,245782,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEDW,252159,LE,04R,05R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEDW,241244,LE,06,07,2026-01-01,2026-04-01,2026-02-15,2019-06-26,2426.0,ok
+KEGT,241722,LE,17,18,2025-07-01,2025-10-01,2025-08-16,2013-11-12,4295.0,ok
+KEIK,244017,LE,15,16,2023-01-01,2023-04-01,2023-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEKO,241189,LE,05,06,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEMV,243921,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEPM,243245,LE,15,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KESC,243316,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KESF,242844,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEZS,242216,LE,11,12,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFBG,245028,LE,09,10,2026-01-01,2026-04-01,2026-02-15,2021-02-22,1819.0,ok
+KFBR,243679,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFA,241793,LE,02,03,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFT,240893,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFX,242874,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFX,242875,LE,18,19,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFLV,245003,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFNB,243891,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFPK,244938,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFRR,245296,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFSI,244581,LE,17,18,2026-01-01,2026-04-01,2026-02-15,2011-01-17,5508.0,ok
+KFSW,244085,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFWS,242868,LE,17L,18L,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFWS,242867,LE,17R,18R,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFZG,241775,LE,01,02,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGCM,241765,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGEG,240666,LE,07,8,2025-01-01,2025-04-01,2025-02-15,2014-07-16,3867.0,ok
+KGEO,243283,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGEY,244176,LE,15,16,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLE,240280,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLE,240281,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLS,242229,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLS,242230,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGPM,245820,LE,17,18,2022-04-01,2022-07-01,2022-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGTF,245969,LE,16,17,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGYI,243918,LE,17L,18L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHEE,243786,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHEZ,245079,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHLC,244257,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHMY,240556,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOB,244449,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOB,244450,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHON,240961,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOU,242044,LE,12L,13L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOU,242043,LE,12R,13R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHRL,241976,LE,17L,18L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHRL,241975,LE,17R,18R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHVE,240766,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHWQ,241667,LE,08,09,2026-01-01,2026-04-01,2026-02-15,2023-05-09,1013.0,ok
+KHYR,242791,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHYX,243712,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHZE,240591,LE,14,15,2026-01-01,2026-04-01,2026-02-15,2013-04-01,4703.0,ok
+KHZY,240008,LE,08,09,2023-04-01,2023-07-01,2023-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KIDI,242835,LE,10,11,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KIDL,242053,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KIIB,244953,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KJOT,239934,LE,12,13,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KJXN,243208,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLAL,242496,LE,09,10,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLBE,243454,LE,05,6,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLCG,240926,LE,04,05,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLCG,240928,LE,17,18,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLEE,243242,LE,03,04,2023-07-01,2023-10-01,2023-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLFK,243081,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLGD,244441,LE,16,17,2026-01-01,2026-04-01,2026-02-15,2012-01-16,5144.0,ok
+KLKV,241851,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLLJ,244417,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLNA,242335,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLNA,242336,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLNA,242337,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLND,241038,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLOL,243097,LE,01,02,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLOL,243098,LE,07,08,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLRD,243628,LE,17L,18L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLRD,243627,LE,17R,18R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLTS,242878,LE,17L,18L,2026-01-01,2026-04-01,2026-02-15,2015-10-18,3773.0,ok
+KLTS,242877,LE,17R,18R,2026-01-01,2026-04-01,2026-02-15,2015-11-19,3741.0,ok
+KLWL,241982,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLWT,243791,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLWT,243793,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMBL,244600,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMCB,244918,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMCN,244490,LE,13,14,2026-01-01,2026-04-01,2026-02-15,2011-10-31,5221.0,ok
+KMDA,245835,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMHE,242847,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMHE,242848,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMIE,244960,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMIW,242396,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMKC,245229,LE,03,4,2024-04-01,2024-07-01,2024-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMLD,245902,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMLS,243390,LE,12,13,2026-01-01,2026-04-01,2026-02-15,2012-01-14,5146.0,ok
+KMOB,244782,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMRF,240091,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMRF,240092,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMRF,240093,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMSO,245275,LE,11,12,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMTV,245768,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMYZ,241067,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KN13,240597,LE,08,09,2023-07-01,2023-10-01,2023-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNFD,239646,LE,04,05,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNFD,239647,LE,10,11,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNFW,241041,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNQX,244428,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNQX,244429,LE,07,08,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNQX,244430,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNUC,244837,LE,05,06,2026-01-01,2026-04-01,2026-02-15,2016-08-12,3474.0,ok
+KOFK,245096,LE,01,02,2026-01-01,2026-04-01,2026-02-15,2013-05-21,4653.0,ok
+KOKB,243706,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOKZ,242630,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOLS,244861,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOLY,242836,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOMN,245539,LE,08,09,2023-07-01,2023-10-01,2023-08-16,2010-05-20,4836.0,ok
+KONO,241346,LE,14,15,2022-07-01,2022-10-01,2022-08-16,2015-03-04,2722.0,ok
+KOSH,243358,LE,04,5,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOVE,242923,LE,01,02,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOVE,242924,LE,12,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOWB,243877,LE,05,06,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPAM,243392,LE,13L,14L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPAM,243391,LE,13R,14R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPDT,242101,LE,07,08,2026-01-01,2026-04-01,2026-02-15,2014-01-17,4412.0,ok
+KPHD,240615,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPKD,243632,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPLK,242928,LE,11,12,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPNM,244602,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPOH,241118,LE,11,12,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPSX,241390,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPYG,245930,LE,05,06,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRCM,242206,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRCZ,241606,LE,13,14,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRDM,245832,LE,04,5,2024-07-01,2024-10-01,2024-08-16,2015-08-26,3278.0,ok
+KRDM,245833,LE,10,11,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRND,244526,LE,14L,15L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRND,244525,LE,14R,15R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNO,245056,LE,07,08,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNO,245058,LE,16L,17L,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNO,245057,LE,16R,17R,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNP,242250,LE,10,11,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNV,242334,LE,17,18,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KROA,243347,LE,15,16,2024-10-01,2025-01-01,2024-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRPX,243716,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRPX,243717,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRQE,241412,LE,02,03,2026-01-01,2026-04-01,2026-02-15,2025-04-30,291.0,ok
+KRST,244418,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRWL,244263,LE,10,11,2026-01-01,2026-04-01,2026-02-15,2013-06-20,4623.0,ok
+KS39,245525,LE,10,11,2023-01-01,2023-04-01,2023-02-15,2015-03-20,2889.0,ok
+KSBM,243032,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSDY,242851,LE,10,11,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSHR,244839,LE,05,06,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSHR,244841,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSIK,241051,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSKF,244155,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSLH,244368,LE,09,10,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSLH,244369,LE,16,17,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSOW,244522,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSOW,244523,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSPZ,240330,LE,05,06,2026-01-01,2026-04-01,2026-02-15,2011-05-12,5393.0,ok
+KSTK,241324,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTBN,243340,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTBR,241128,LE,05,06,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTCL,242245,LE,11,12,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTIK,241406,LE,12,13,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTIK,241407,LE,17,18,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTMA,241126,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTNX,242333,LE,14,15,2026-01-01,2026-04-01,2026-02-15,2022-10-30,1204.0,ok
+KTOC,242083,LE,02,03,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTPL,243840,LE,02,03,2026-01-01,2026-04-01,2026-02-15,2025-04-28,293.0,ok
+KTPL,243841,LE,15,16,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTQE,245565,LE,14,15,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTRL,244722,LE,17,18,2024-10-01,2025-01-01,2024-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTUS,242912,LE,03,4,2025-01-01,2025-04-01,2025-02-15,2015-11-12,3383.0,ok
+KTUS,242913,LE,11R,12,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTYR,245635,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KU14,244356,LE,16,17,2024-04-01,2024-07-01,2024-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KU25,240965,LE,10,11,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KUOS,241285,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVAD,242109,LE,18L,19L,2026-01-01,2026-04-01,2026-02-15,2011-07-11,5333.0,ok
+KVAD,242108,LE,18R,19R,2026-01-01,2026-04-01,2026-02-15,2011-07-24,5320.0,ok
+KVCT,242954,LE,12L,13,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVCT,242955,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVDI,241744,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVDI,241745,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVLD,243592,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVPS,245911,LE,01,02,2026-01-01,2026-04-01,2026-02-15,2014-11-09,4116.0,ok
+KWVI,240839,LE,08,09,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KWWR,240368,LE,05,6,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KX26,241275,LE,04,05,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KX26,241276,LE,08,10,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KXBP,240371,LE,17,18,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+MO61,344651,LE,09,1,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PABR,242079,LE,06,08,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PABV,244621,LE,01L,02L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PABV,244620,LE,01R,02R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PACD,245711,LE,14,15,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PACI,253659,LE,03,04,2026-01-01,2026-04-01,2026-02-15,2021-06-08,1713.0,ok
+PACM,239708,LE,10,11,2026-01-01,2026-04-01,2026-02-15,2024-02-10,736.0,ok
+PACX,251835,LE,01,02,2026-01-01,2026-04-01,2026-02-15,2017-12-26,2973.0,ok
+PADE,239661,LE,02,03,2026-01-01,2026-04-01,2026-02-15,2014-11-05,4120.0,ok
+PADE,239662,LE,11,12,2026-01-01,2026-04-01,2026-02-15,2016-03-19,3620.0,ok
+PADQ,241469,LE,07,08,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PADU,245769,LE,12,13,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAEH,239714,LE,14,15,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAEN,242771,LE,01L,02L,2026-01-01,2026-04-01,2026-02-15,2017-02-03,3299.0,ok
+PAEN,242770,LE,01R,02R,2026-01-01,2026-04-01,2026-02-15,2017-02-14,3288.0,ok
+PAFM,239678,LE,09,10,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAGA,244609,LE,07,08,2026-01-01,2026-04-01,2026-02-15,2015-02-16,4017.0,ok
+PAGL,257286,LE,02,03,2026-01-01,2026-04-01,2026-02-15,2018-03-31,2878.0,ok
+PAHC,254311,LE,01,02,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAIK,239666,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAIL,239718,LE,07,08,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAIL,239719,LE,17,18,2026-01-01,2026-04-01,2026-02-15,2018-11-26,2638.0,ok
+PAIM,239673,LE,06,07,2026-01-01,2026-04-01,2026-02-15,2012-05-26,5013.0,ok
+PAKI,256298,LE,15,17,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PALG,246959,LE,06,07,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PALU,239658,LE,08,09,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PANI,247906,LE,10,11,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PANU,239665,LE,02,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAPM,239721,LE,13,14,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAPO,252366,LE,01,03,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PASV,239687,LE,16,17,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PATC,257776,LE,16,17,2026-01-01,2026-04-01,2026-02-15,2015-01-01,4063.0,ok
+PATE,249795,LE,07,08,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PATL,239688,LE,16,17,2026-01-01,2026-04-01,2026-02-15,2018-06-15,2802.0,ok
+PATQ,239654,LE,06,07,2026-01-01,2026-04-01,2026-02-15,2015-01-01,4063.0,ok
+PAUN,239697,LE,08,09,2021-11-01,2022-01-01,2021-12-01,2015-07-08,2338.0,ok
+PAVC,253770,LE,07,08,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAWS,239694,LE,03,04,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PFKK,246610,LE,06,07,2026-01-01,2026-04-01,2026-02-15,2012-10-10,4876.0,ok
+PFKU,257086,LE,06,07,2026-01-01,2026-04-01,2026-02-15,2019-06-21,2431.0,ok
+CT29,254116,HE,36,35,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+F95,257932,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+FD38,253624,HE,33,34,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K0R3,245574,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K38S,240006,HE,30,31,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K47A,241326,HE,22,23,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K4J5,242540,HE,27,28,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K55J,244872,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K6S5,244888,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7A3,241741,HE,26,24,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7F3,243372,HE,35R,36R,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7F3,243371,HE,35L,36L,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K7N1,240376,HE,32,31,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+K8V1,244281,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAAF,241071,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KABY,244793,HE,22,23,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KABY,244794,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KACJ,245804,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KADH,245658,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KADS,242113,HE,33,34,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KADT,240122,HE,21,22,2026-01-01,2026-04-01,2026-02-15,2018-03-02,2907.0,ok
+KADT,240123,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAEL,243005,HE,22,23,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAEL,243006,HE,34,35,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAFF,242033,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAGZ,242554,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAHC,241020,HE,26,27,2026-01-01,2026-04-01,2026-02-15,2014-06-27,4251.0,ok
+KAIG,241145,HE,26,27,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAIG,241146,HE,34,35,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAIZ,241747,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAKQ,243508,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KALM,241074,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAOH,244324,HE,27,28,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KASL,243368,HE,19,20,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KASN,244022,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAST,245507,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KASY,244634,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KATS,245522,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KATS,245523,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KATW,242982,HE,29,30,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAUS,243456,HE,35R,36R,2022-04-01,2022-07-01,2022-05-16,2016-03-26,2242.0,ok
+KAUS,243455,HE,35L,36L,2022-04-01,2022-07-01,2022-05-16,2016-05-08,2199.0,ok
+KAVK,243099,HE,26,27,2026-01-01,2026-04-01,2026-02-15,2012-06-17,4991.0,ok
+KAVK,243100,HE,35,36,2025-07-01,2025-10-01,2025-08-16,2012-06-17,4808.0,ok
+KAVO,243801,HE,22,23,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KAVO,243802,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBAM,242158,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBAM,242159,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBBP,239744,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBCB,241861,HE,30,31,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBEH,242438,HE,27,28,2026-01-01,2026-04-01,2026-02-15,2021-11-26,1542.0,ok
+KBEH,242439,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIE,241466,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIE,241467,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIF,242341,HE,21,22,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIH,241079,HE,25,26,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIH,241081,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBIX,241583,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBQR,240377,HE,26,27,2025-04-01,2025-07-01,2025-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBRO,244286,HE,35,36,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBRY,242169,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBTF,241443,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBTM,244646,HE,29,30,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBVX,241439,HE,25,26,2022-07-01,2022-10-01,2022-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KBVX,241440,HE,35,36,2022-07-01,2022-10-01,2022-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCDR,242165,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCDR,242166,HE,29,30,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCFS,245186,HE,23,24,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCFS,245187,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCHK,248301,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCII,242144,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCKC,244098,HE,27,28,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCKF,242717,HE,23,24,2026-01-01,2026-04-01,2026-02-15,2013-11-28,4462.0,ok
+KCLL,243971,HE,28,29,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCLL,243972,HE,34,35,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCLM,245164,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCMX,244798,HE,31,32,2026-01-01,2026-04-01,2026-02-15,2011-04-12,5423.0,ok
+KCNK,241203,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCSB,243137,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCTB,240774,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCVB,244850,HE,33,34,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCVO,241313,HE,35,36,2023-07-01,2023-10-01,2023-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KCVO,241313,HE,36,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDIJ,245299,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDLO,241409,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDLS,244744,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDTL,243101,HE,31,32,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDVK,243739,HE,30,31,2024-04-01,2024-07-01,2024-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDXX,241718,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KDXX,241719,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KECS,245782,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEDW,252159,HE,22L,23L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEDW,241244,HE,24,25,2026-01-01,2026-04-01,2026-02-15,2019-06-05,2447.0,ok
+KEGT,241722,HE,35,36,2025-07-01,2025-10-01,2025-08-16,2013-11-13,4294.0,ok
+KEIK,244017,HE,33,34,2023-01-01,2023-04-01,2023-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEKO,241189,HE,23,24,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEMV,243921,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEPM,243245,HE,33,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KESC,243316,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KESF,242844,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KEZS,242216,HE,29,30,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFBG,245028,HE,27,28,2026-01-01,2026-04-01,2026-02-15,2020-11-11,1922.0,ok
+KFBR,243679,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFA,241793,HE,20,21,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFT,240893,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFX,242874,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFFX,242875,HE,36,1,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFLV,245003,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFNB,243891,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFPK,244938,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFRR,245296,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFSI,244581,HE,35,36,2026-01-01,2026-04-01,2026-02-15,2011-01-17,5508.0,ok
+KFSW,244085,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFWS,242868,HE,35R,36R,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KFZG,241775,HE,19,20,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGEG,240666,HE,25,26,2025-01-01,2025-04-01,2025-02-15,2014-06-25,3888.0,ok
+KGEO,243283,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGEY,244176,HE,33,34,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLE,240280,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLE,240281,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLS,242229,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGLS,242230,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGTF,245969,HE,34,35,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KGYI,243918,HE,35R,36R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHEE,243786,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHEZ,245079,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHLC,244257,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHMY,240556,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOB,244449,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOB,244450,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHON,240961,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOU,242044,HE,30R,31R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHOU,242043,HE,30L,31L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHRL,241976,HE,35R,36R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHRL,241975,HE,35L,36L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHVE,240766,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHWQ,241667,HE,26,27,2026-01-01,2026-04-01,2026-02-15,2023-04-08,1044.0,ok
+KHYR,242791,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHYX,243712,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KHZE,240591,HE,32,33,2026-01-01,2026-04-01,2026-02-15,2013-03-15,4720.0,ok
+KHZY,240008,HE,26,27,2023-04-01,2023-07-01,2023-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KIDI,242835,HE,28,29,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KIDL,242053,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KIIB,244953,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KJOT,239934,HE,30,31,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KJXN,243208,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLAL,242496,HE,27,28,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLBE,243454,HE,23,24,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLCG,240926,HE,22,23,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLCG,240928,HE,35,36,2024-01-01,2024-04-01,2024-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLEE,243242,HE,21,22,2023-07-01,2023-10-01,2023-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLFK,243081,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLGD,244441,HE,34,35,2026-01-01,2026-04-01,2026-02-15,2012-01-10,5150.0,ok
+KLKV,241851,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLLJ,244417,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLNA,242335,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLNA,242336,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLNA,242337,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLND,241038,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLOL,243097,HE,19,20,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLOL,243098,HE,25,26,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLRD,243628,HE,35R,36R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLRD,243627,HE,35L,36L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLTS,242878,HE,35R,36R,2026-01-01,2026-04-01,2026-02-15,2015-10-16,3775.0,ok
+KLTS,242877,HE,35L,36L,2026-01-01,2026-04-01,2026-02-15,2015-11-16,3744.0,ok
+KLWL,241982,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KLWT,243793,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMBL,244600,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMCB,244918,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMCN,244490,HE,31,32,2026-01-01,2026-04-01,2026-02-15,2011-10-03,5249.0,ok
+KMDA,245835,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMHE,242847,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMHE,242848,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMIE,244960,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMIW,242396,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMKC,245229,HE,21,22,2024-04-01,2024-07-01,2024-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMLD,245902,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMLS,243390,HE,30,31,2026-01-01,2026-04-01,2026-02-15,2011-12-20,5171.0,ok
+KMOB,244782,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMRF,240091,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMRF,240092,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMRF,240093,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMSO,245275,HE,29,30,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMTV,245768,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KMYZ,241067,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KN13,240597,HE,26,27,2023-07-01,2023-10-01,2023-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNFD,239646,HE,22,23,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNFD,239647,HE,28,29,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNFW,241041,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNQX,244428,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNQX,244429,HE,25,26,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNQX,244430,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KNUC,244837,HE,23,24,2026-01-01,2026-04-01,2026-02-15,2016-07-27,3490.0,ok
+KOFK,245096,HE,19,20,2026-01-01,2026-04-01,2026-02-15,2013-05-04,4670.0,ok
+KOKB,243706,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOKZ,242630,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOLS,244861,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOLY,242836,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOMN,245539,HE,26,27,2023-07-01,2023-10-01,2023-08-16,2010-04-16,4870.0,ok
+KONO,241346,HE,32,33,2022-07-01,2022-10-01,2022-08-16,2015-02-17,2737.0,ok
+KOSH,243358,HE,22,23,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOVE,242923,HE,19,20,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOVE,242924,HE,30,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KOWB,243877,HE,23,24,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPAM,243392,HE,31R,32R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPAM,243391,HE,31L,32L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPDT,242101,HE,25,26,2026-01-01,2026-04-01,2026-02-15,2014-01-03,4426.0,ok
+KPHD,240615,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPKD,243632,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPLK,242928,HE,29,30,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPNM,244602,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPOH,241118,HE,29,30,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KPYG,245930,HE,23,24,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRCM,242206,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRCZ,241606,HE,31,32,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRDM,245832,HE,22,23,2024-07-01,2024-10-01,2024-08-16,2015-08-16,3288.0,ok
+KRDM,245833,HE,28,29,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRND,244526,HE,32R,33R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRND,244525,HE,32L,33L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNO,245056,HE,25,26,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNO,245058,HE,34R,35R,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNO,245057,HE,34L,35L,2023-10-01,2024-01-01,2023-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNP,242250,HE,28,29,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRNV,242334,HE,35,36,2024-07-01,2024-10-01,2024-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KROA,243347,HE,33,34,2024-10-01,2025-01-01,2024-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRPX,243716,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRPX,243717,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRQE,241412,HE,20,21,2026-01-01,2026-04-01,2026-02-15,2025-04-16,305.0,ok
+KRST,244418,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KRWL,244263,HE,28,29,2026-01-01,2026-04-01,2026-02-15,2013-05-31,4643.0,ok
+KS39,245525,HE,28,29,2023-01-01,2023-04-01,2023-02-15,2015-02-28,2909.0,ok
+KSBM,243032,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSDY,242851,HE,28,29,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSHR,244839,HE,23,24,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSHR,244841,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSIK,241051,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSKF,244155,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSLH,244368,HE,27,28,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSLH,244369,HE,34,35,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSOW,244522,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSOW,244523,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KSPZ,240330,HE,23,24,2026-01-01,2026-04-01,2026-02-15,2011-05-03,5402.0,ok
+KSTK,241324,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTBN,243340,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTBR,241128,HE,23,24,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTCL,242245,HE,29,30,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTIK,241406,HE,30,31,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTMA,241126,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTNX,242333,HE,32,33,2026-01-01,2026-04-01,2026-02-15,2022-09-20,1244.0,ok
+KTOC,242083,HE,20,21,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTPL,243840,HE,20,21,2026-01-01,2026-04-01,2026-02-15,2025-04-10,311.0,ok
+KTPL,243841,HE,33,34,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTQE,245565,HE,32,33,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTRL,244722,HE,35,36,2024-10-01,2025-01-01,2024-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KTUS,242912,HE,21,22,2025-01-01,2025-04-01,2025-02-15,2015-10-31,3395.0,ok
+KTUS,242913,HE,29L,30,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KU14,244356,HE,34,35,2024-04-01,2024-07-01,2024-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KU25,240965,HE,28,29,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KUOS,241285,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVCT,242954,HE,30R,31,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVCT,242955,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVDI,241744,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVDI,241745,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVLD,243592,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KVPS,245911,HE,19,20,2026-01-01,2026-04-01,2026-02-15,2014-10-14,4142.0,ok
+KWVI,240839,HE,26,27,2022-10-01,2023-01-01,2022-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KWWR,240368,HE,23,24,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KX26,241275,HE,22,23,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KX26,241276,HE,26,28,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+KXBP,240371,HE,35,36,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+MO61,344651,HE,27,19,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PABR,242079,HE,24,26,2021-11-01,2022-01-01,2021-12-01,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PABV,244621,HE,19R,20R,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PABV,244620,HE,19L,20L,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PACD,245711,HE,32,33,2025-01-01,2025-04-01,2025-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PACI,253659,HE,21,22,2026-01-01,2026-04-01,2026-02-15,2021-06-16,1705.0,ok
+PACM,239708,HE,28,29,2026-01-01,2026-04-01,2026-02-15,2024-02-20,726.0,ok
+PACX,251835,HE,19,20,2026-01-01,2026-04-01,2026-02-15,2018-01-01,2967.0,ok
+PADE,239661,HE,20,21,2026-01-01,2026-04-01,2026-02-15,2014-11-15,4110.0,ok
+PADE,239662,HE,29,30,2026-01-01,2026-04-01,2026-02-15,2016-03-25,3614.0,ok
+PADQ,241469,HE,25,26,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PADU,245769,HE,30,31,2025-07-01,2025-10-01,2025-08-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAEH,239714,HE,32,33,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAEN,242771,HE,19R,20R,2026-01-01,2026-04-01,2026-02-15,2017-02-16,3286.0,ok
+PAEN,242770,HE,19L,20L,2026-01-01,2026-04-01,2026-02-15,2017-02-17,3285.0,ok
+PAFM,239678,HE,27,28,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAGA,244609,HE,25,26,2026-01-01,2026-04-01,2026-02-15,2015-03-07,3998.0,ok
+PAGL,257286,HE,20,21,2026-01-01,2026-04-01,2026-02-15,2018-04-08,2870.0,ok
+PAHC,254311,HE,19,20,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAIK,239666,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAIL,239718,HE,25,26,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAIL,239719,HE,35,36,2026-01-01,2026-04-01,2026-02-15,2018-11-23,2641.0,ok
+PAIM,239673,HE,24,25,2026-01-01,2026-04-01,2026-02-15,2012-06-08,5000.0,ok
+PAKI,256298,HE,33,35,2025-10-01,2026-01-01,2025-11-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PALG,246959,HE,24,25,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PALU,239658,HE,26,27,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PANI,247906,HE,28,29,2022-01-01,2022-04-01,2022-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PANU,239665,HE,20,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAPM,239721,HE,31,32,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAPO,252366,HE,19,21,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PASV,239687,HE,34,35,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PATC,257776,HE,34,35,2026-01-01,2026-04-01,2026-02-15,2015-01-01,4063.0,ok
+PATE,249795,HE,25,26,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PATL,239688,HE,34,35,2026-01-01,2026-04-01,2026-02-15,2018-06-15,2802.0,ok
+PATQ,239654,HE,24,25,2026-01-01,2026-04-01,2026-02-15,2015-01-01,4063.0,ok
+PAUN,239697,HE,26,27,2021-11-01,2022-01-01,2021-12-01,2015-07-14,2332.0,ok
+PAVC,253770,HE,25,26,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PAWS,239694,HE,21,22,2026-01-01,2026-04-01,2026-02-15,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+PFKK,246610,HE,24,25,2026-01-01,2026-04-01,2026-02-15,2012-10-20,4866.0,ok
+PFKU,257086,HE,24,25,2026-01-01,2026-04-01,2026-02-15,2019-07-02,2420.0,ok
+3NE5,349493,LE,12,11,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+US-5652,349508,LE,9,10,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+3NE5,349493,HE,30,29,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
+US-5652,349508,HE,27,28,2026-04-01,2026-07-01,2026-05-16,,,model does not confirm this as a pure magnetic-drift relabel within the search horizon
